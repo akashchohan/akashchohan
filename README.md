@@ -8,7 +8,7 @@ I'm a researcher and engineer in Surrey, UK, working with sensors, embedded syst
 
 ### Now
 - **[New senses](https://github.com/akashchohan/cautalabs/tree/main/programmes/p4-new-senses)**: can you learn to *feel* where a sound comes from? First experiment, being planned.
-- **[Cauta](https://github.com/akashchohan/cautalabs/tree/main/programmes/p1-personal-edge-ai/agent)**: my own AI on a Raspberry Pi, with ears, eyes, a voice and a memory that stays when I change the model behind it. Working, early.
+- **Cauta**: my own AI on a Raspberry Pi and a Mac, with ears, eyes, a voice and a memory that stays when I change the model behind it. I use it every day; the code is private.
 - **[Twin](https://github.com/akashchohan/Twin)**: use two accounts of the same Mac app at the same time. Free, open source, in beta.
 
 ### Before
