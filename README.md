@@ -15,4 +15,4 @@ I'm a researcher and engineer in Surrey, UK, working with sensors, embedded syst
 - **[Quantum sensing on silicon carbide](https://github.com/akashchohan/modular-odmr-silicon-carbide)**: a low-cost ODMR system that works at room temperature.
 - **[Food quality sensing](https://github.com/akashchohan/cautalabs-food-model)**: a prototype with near-infrared cameras, a spectral sensor and a gas sensor.
 
-[akashchohan.com](https://www.akashchohan.com/)
+[akashchohan.com](https://www.akashchohan.com/) · [LinkedIn](https://www.linkedin.com/in/akashchohan)
