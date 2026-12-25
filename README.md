@@ -1,19 +1,18 @@
-Hi ![](https://user-images.githubusercontent.com/18350557/176309783-0785949b-9127-417c-8b55-ab5a4333674e.gif)My name is Akash Chohan
-====================================================================================================================================
+# Akash Chohan
 
-Researcher (Always In-Depth)
-------------------------------------
+### Evolution is slow. I'm not waiting.
 
-Edge AI • Embedded Systems • Earth Observation  
-Building low-power AI pipelines for environmental and space applications
+I build new human abilities and test whether people can really learn them.
 
-Passionate about innovation and development, I focus on implementing unique and transformative ideas.
+I'm a researcher and engineer in Surrey, UK, working with sensors, embedded systems and on-device AI. I run [CautaLabs](https://github.com/akashchohan/cautalabs), my independent research lab.
 
-*   🌍  Guildford, Surrey, England
-*   ✉️  You can contact me at [akashchohan470@gmail.com](mailto:akashchohan470@gmail.com)
+### Now
+- **[New senses](https://github.com/akashchohan/cautalabs/tree/main/programmes/p4-new-senses)**: can you learn to *feel* where a sound comes from? First experiment, being planned.
+- **[Cauta](https://github.com/akashchohan/cautalabs/tree/main/programmes/p1-personal-edge-ai/agent)**: my own AI on a Raspberry Pi, with ears, eyes, a voice and a memory that stays when I change the model behind it. Working, early.
+- **[Twin](https://github.com/akashchohan/Twin)**: use two accounts of the same Mac app at the same time. Free, open source, in beta.
 
-                    
-### Socials  <p align="left"> <a href="https://www.facebook.com/akash.chohan.71/" target="_blank" rel="noreferrer"> <a href="https://www.linkedin.com/in/akash-chohan-956169229/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/linkedin.svg" width="32" height="32" /></a> <a href="https://www.stackoverflow.com/users/19979436/akash-chohan" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/stackoverflow.svg" width="32" height="32" /></a></p>
+### Before
+- **[Quantum sensing on silicon carbide](https://github.com/akashchohan/modular-odmr-silicon-carbide)**: a low-cost ODMR system that works at room temperature.
+- **[Food quality sensing](https://github.com/akashchohan/cautalabs-food-model)**: a prototype with near-infrared cameras, a spectral sensor and a gas sensor.
 
-
-### Support Me
+[akashchohan.com](https://www.akashchohan.com/)
